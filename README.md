@@ -1,5 +1,7 @@
 # E-commerce Customer Segmentation (RFM + Clustering)
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mattghaly/Customer-Segment/blob/main/customer_segmentation_rfm.ipynb)
+
 Segmenting an online retailer's customers into actionable groups so marketing can move from one-size-fits-all campaigns to targeted retention, upselling and reactivation.
 
 Built as a project for the **AI in Business** course at the German International University (GIU).
