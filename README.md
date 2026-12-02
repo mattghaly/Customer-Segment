@@ -6,6 +6,8 @@ Segmenting an online retailer's customers into actionable groups so marketing ca
 
 Built as a project for the **AI in Business** course at the German International University (GIU).
 
+📊 **Presentation:** [`Customer-Segmentation-Presentation.pptx`](Customer-Segmentation-Presentation.pptx) (43 slides: business case, method, segments and recommendations).
+
 ## The problem
 
 The business wants to know **who its most valuable, loyal and at-risk customers are**, so it can tailor campaigns to each group and increase customer lifetime value.
